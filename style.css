@@ -211,7 +211,7 @@ h2{
     margin: 0;
     
     transition: background 0.5s ease-in-out;
-    background: url('art.webp') no-repeat center center/cover;
+    background: url('Images/art.webp') no-repeat center center/cover;
     background-attachment: fixed;
     height: 100vh;
     width: 100%;
@@ -257,7 +257,7 @@ h2{
       border-bottom: solid #000;
       justify-content: space-evenly;
      
-      background: rgb(51, 51,51);
+      background:#270225;
     } 
     .cards{
     margin: -30px 0 50px 0;
@@ -300,7 +300,7 @@ h2{
   padding: 0;
   gap: 20px;
   width: 100%;
-  background: url('about.jpg?v=1') no-repeat center center/cover;
+  background: url('Images/about.jpg?v=1') no-repeat center center/cover;
   background-attachment: fixed;
 }
 
@@ -425,7 +425,7 @@ h2{
   width: 100%;
   overflow: hidden;
   position: relative;
-  background: #f8f8f8;
+  background: #b497ae;
   padding: 50px 0;
   display: flex;
   flex-direction: column;
@@ -507,7 +507,7 @@ button.prev:hover, button.next:hover {
   align-items: center;
   justify-content: center;
   padding: 50px 0;
-  background: rgb(40, 19 ,42)
+  background: #270225;
   
 }
 
@@ -571,8 +571,7 @@ button.prev:hover, button.next:hover {
 .logos{
   overflow: hidden;
   padding:60px 0 ;
-  background-color:#928e8e ;
-  white-space: nowrap;
+  background-color: #b497ae;  white-space: nowrap;
   position: relative;
 }
 .logos:before, .logos:after {
@@ -648,7 +647,7 @@ background-color: #fff;
 }
 .joy{
   position: relative;
-  background: url('queer.webp?v=1') no-repeat center center/cover;
+  background: url('Images/queer.webp?v=1') no-repeat center center/cover;
   background-attachment: fixed;
   height: 110vh;
   display:flex;
@@ -686,7 +685,7 @@ background-color: #fff;
 
 #foot {
   height: 50vh;
-  background-color: #a5b3fd;
+  background-color: #b497ae;
 
 }
 .foot{
@@ -745,7 +744,7 @@ background-color: #fff;
 
 .about-hero{
   position: relative;
-  background: url('history.jpg?v=1') no-repeat center center/cover;
+  background: url('Images/history.jpg?v=1') no-repeat center center/cover;
   background-attachment: fixed;
   height: 100vh;
   display:flex;
@@ -996,7 +995,7 @@ padding: 0px;
 }
 .sobriety-hero{
   position: relative;
-  background: url('sob.png?v=1') no-repeat center center/cover;
+  background: url('Images/sob.png?v=1') no-repeat center center/cover;
   background-attachment: fixed;
   height: 100vh;
   display:flex;
@@ -1121,7 +1120,7 @@ margin-right: 50px;
 
 .contact-hero{
   position: relative;
-  background: url('contact.jpg?v=1') no-repeat center center/cover;
+  background: url('Images/contact.jpg?v=1') no-repeat center center/cover;
   background-attachment: fixed;
   height: 100vh;
   display:flex;
@@ -1129,7 +1128,9 @@ margin-right: 50px;
   align-items: center;
   text-align: justify;
 }
-
+#cont{
+  color: #a363aa;
+}
 .contact-hero::before {
   content: "";
   position: absolute;
